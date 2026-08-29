@@ -1,0 +1,9 @@
+{
+  "id": "double-click-reader",
+  "name": "Double Click Reader",
+  "version": "0.5.0",
+  "minAppVersion": "1.5.0",
+  "description": "Double-click to read from that point, with automatic following scroll.",
+  "author": "大炮轰地球",
+  "isDesktopOnly": false
+}
